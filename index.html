@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Downloader — Free Video Downloader & AI Chatbot</title>
+  <meta name="description" content="Download any YouTube video or Instagram reel in one click. Integrated free chatbot assistant." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">▶</span>
+        <span>Video<span class="grad-text">Downloader</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#downloader">Downloader</a>
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a href="#downloader" class="btn btn-small btn-glow">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- ======= HERO / DOWNLOADER ======= -->
+  <header class="hero" id="downloader">
+    <div class="container">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span> Free • Fast • No Sign-Up
+      </div>
+      <h1 class="hero-title">
+        Download Any <span class="grad-text">YouTube Video</span> or
+        <span class="grad-text">Instagram Reel</span> in Seconds
+      </h1>
+      <p class="hero-sub">
+        Paste the link below and hit download. Works flawlessly with YouTube,
+        Instagram Reels & Posts, TikTok, and 40+ platforms.
+      </p>
+
+      <!-- URL Input Card -->
+      <div class="download-card">
+        <div class="input-wrap">
+          <span class="input-icon">🔗</span>
+          <input
+            type="url"
+            id="urlInput"
+            placeholder="Paste your YouTube / Instagram / TikTok link here..."
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </div>
+        <button class="btn btn-primary btn-big" id="downloadBtn">
+          <span id="btnText">⚡ Download</span>
+          <span class="spinner hidden" id="spinner"></span>
+        </button>
+        <p class="input-hint">Example: https://www.youtube.com/watch?v=... &nbsp;|&nbsp; https://www.instagram.com/reel/...</p>
+      </div>
+
+      <!-- Platform chips -->
+      <div class="platform-chips">
+        <span class="chip"><span class="chip-icon">▶️</span> YouTube</span>
+        <span class="chip"><span class="chip-icon">📸</span> Instagram Reels</span>
+        <span class="chip"><span class="chip-icon">🎵</span> TikTok</span>
+        <span class="chip"><span class="chip-icon">🐦</span> Twitter / X</span>
+        <span class="chip"><span class="chip-icon">📘</span> Facebook</span>
+        <span class="chip"><span class="chip-icon">➕</span> 40+ More</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= RESULT AREA ======= -->
+  <section class="result-section">
+    <div class="container">
+      <div id="resultArea" class="result-area"></div>
+    </div>
+  </section>
+
+  <!-- ======= FEATURES ======= -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2 class="section-title">Why Choose <span class="grad-text">Video Downloader</span>?</h2>
+      <p class="section-sub">Everything you need, completely free.</p>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🚀</div>
+          <h3>Lightning Fast</h3>
+          <p>Optimized servers process your downloads in seconds, not minutes.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔓</div>
+          <h3>100% Free Forever</h3>
+          <p>No hidden charges, no premium tiers, no sign-up required. Ever.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>Safe & Secure</h3>
+          <p>Your links never touch our servers. All processing is handled independently.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🤖</div>
+          <h3>AI Chat Assistant</h3>
+          <p>Our built-in free chatbot helps you instantly — just ask anything!</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>Works Everywhere</h3>
+          <p>Mobile, tablet, desktop — any browser, any device, no app installs.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎬</div>
+          <h3>HD Quality</h3>
+          <p>Download in crisp Full HD quality up to the source's max resolution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= HOW IT WORKS ======= -->
+  <section class="how" id="how">
+    <div class="container">
+      <h2 class="section-title">How It <span class="grad-text">Works</span></h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Copy Link</h3>
+          <p>Copy the URL of the video or reel you want from YouTube or Instagram.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Paste Here</h3>
+          <p>Paste the link into the box on this page and press <strong>Download</strong>.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Save File</h3>
+          <p>Click the download button that appears and enjoy your offline video!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked <span class="grad-text">Questions</span></h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Is Video Downloader really free?</summary>
+          <p>Yes! 100% free with no limits, no sign-ups, and no subscription. We believe downloading should be easy for everyone.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is the chatbot free too?</summary>
+          <p>Absolutely. The integrated chatbot is completely free to use and available 24/7. Ask it anything — download help, tips, or just chat!</p>
+        </details>
+        <details class="faq-item">
+          <summary>Which platforms are supported?</summary>
+          <p>YouTube, Instagram (reels/posts/stories), TikTok, Facebook, Twitter/X, Vimeo, Reddit, Pinterest, and 40+ more platforms.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I download videos on my phone?</summary>
+          <p>Yes. The website works perfectly on any device and browser. Just paste the link and download directly to your phone.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Is it legal to download videos?</summary>
+          <p>Please respect copyright laws and only download content you have permission to use. Video Downloader should only be used for personal, offline viewing of content you own or have rights to.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">▶</span>
+            <span>Video<span class="grad-text">Downloader</span></span>
+          </a>
+          <p>Free video downloader & smart chatbot assistant.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Quick Links</h4>
+            <a href="#downloader">Downloader</a>
+            <a href="#features">Features</a>
+            <a href="#how">How It Works</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <a href="#">Terms of Use</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Disclaimer</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Video Downloader. All rights reserved. For personal use only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======= CHATBOT WIDGET ======= -->
+  <div class="chat-widget" id="chatWidget">
+    <div class="chat-toggle" id="chatToggle" aria-label="Open chatbot">
+      <span class="chat-toggle-icon">💬</span>
+      <span class="chat-notif" id="chatNotif">1</span>
+    </div>
+
+    <div class="chat-panel hidden" id="chatPanel">
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="chat-avatar">🤖</div>
+        <div class="chat-header-info">
+          <h3>Download Assistant</h3>
+          <span class="online-status"><span class="status-dot"></span> Online • Free</span>
+        </div>
+        <button class="chat-close" id="chatClose" aria-label="Close chat">✕</button>
+      </div>
+
+      <!-- Messages -->
+      <div class="chat-body" id="chatBody">
+        <div class="msg bot-msg">
+          <div class="msg-avatar">🤖</div>
+          <div class="msg-bubble">
+            Hi there! 👋 I'm your <strong>Download Assistant</strong>, your free helper.
+            <br /><br />
+            I can help you:
+            <br />🎬 Download YouTube / Instagram videos
+            <br />ℹ️ Answer questions about this site
+            <br />💡 Give tips & tricks
+            <br /><br />
+            <em>Try pasting a video link here and I'll download it for you!</em>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick replies -->
+      <div class="chat-quick" id="chatQuick">
+        <button class="quick-btn" data-q="download">📥 How to download?</button>
+        <button class="quick-btn" data-q="platforms">🌐 Supported sites</button>
+        <button class="quick-btn" data-q="free">💰 Is it free?</button>
+      </div>
+
+      <!-- Input -->
+      <div class="chat-input-wrap">
+        <input type="text" id="chatInput" placeholder="Type your message or paste a link..." autocomplete="off" />
+        <button id="chatSend" aria-label="Send message">➤</button>
+      </div>
+      <div class="chat-disclaimer">Free AI assistant — responses are automated.</div>
+    </div>
+  </div>
+
+  <!-- ======= TOAST ======= -->
+  <div class="toast hidden" id="toast"></div>
+
+  <script src="js/downloader.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
